@@ -89,4 +89,24 @@ export const projects: Project[] = [
     details:
       "NoiseCore is an e-commerce website designed for selling audio peripherals such as headphones, earphones, and other audio accessories. The website includes Home, Product, About NC, Deals, and Join Member pages, providing users with an organized way to explore products, discover special offers, and learn more about the brand. Built from scratch using HTML, CSS, and JavaScript with a focus on responsive design and interactive user experience.",
   },
+
+  {
+    id: 8,
+    title: "LearningHub",
+    description:
+      "An AI-powered learning and productivity platform that helps users manage assignments, organize study schedules, and integrate Google Calendar through an intelligent AI assistant.",
+    image: "/Picture/8.png",
+    technologies: [
+      "React",
+      "Vite",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Gemini AI",
+      "Google Calendar API",
+    ],
+    github: "https://github.com/Vann0505/LearningHub",
+    details:
+      "LearningHub is an AI-powered learning management and productivity application designed to help students organize their academic activities more efficiently. The platform provides assignment management, an interactive AI assistant powered by Gemini, and Google Calendar integration for managing study schedules and events. Built with React and Vite on the frontend, FastAPI on the backend, and PostgreSQL for data storage, LearningHub combines AI-driven assistance with practical productivity tools in a modern and user-friendly interface.",
+  },
 ];
