@@ -109,4 +109,26 @@ export const projects: Project[] = [
     details:
       "LearningHub is an AI-powered learning management and productivity application designed to help students organize their academic activities more efficiently. The platform provides assignment management, an interactive AI assistant powered by Gemini, and Google Calendar integration for managing study schedules and events. Built with React and Vite on the frontend, FastAPI on the backend, and PostgreSQL for data storage, LearningHub combines AI-driven assistance with practical productivity tools in a modern and user-friendly interface.",
   },
+  
+
+  {
+    id: 9,
+    title: "Used Car Intelligence Platform",
+    description:
+      "An end-to-end data and machine learning platform for analyzing the Indonesian used car market, processing vehicle listings, monitoring data quality, and predicting used car prices.",
+    image: "/Picture/9.png",
+    technologies: [
+      "React",
+      "Vite",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Pandas",
+      "Scikit-learn",
+      "SQL",
+    ],
+    github: "-",
+    details:
+      "Used Car Intelligence Platform is an end-to-end data engineering and machine learning project designed to analyze the Indonesian used car market. The platform processes vehicle listing data through ETL pipelines, organizes data into structured PostgreSQL schemas, and provides data quality monitoring and market analytics. It also integrates a machine learning model to predict used car prices based on vehicle brand, model, location, year, and mileage. Additionally, the platform features automatic vehicle image retrieval with PostgreSQL caching to improve efficiency and reduce repeated external API requests. Built with React and Vite for the frontend, FastAPI for backend services, and PostgreSQL for data storage, the project demonstrates practical applications of data engineering, analytics, and machine learning in a real-world use case.",
+  },
 ];
