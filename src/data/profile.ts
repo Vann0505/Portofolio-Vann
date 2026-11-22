@@ -16,5 +16,5 @@ export const profile = {
 
   contact: "#",
 
-  cvUrl: "/CV-EvanVarianJonandha.pdf",
+  cvUrl: "/CV_EvanVarianJonandha.pdf",
 };
