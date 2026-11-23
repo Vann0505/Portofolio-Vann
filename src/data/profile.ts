@@ -4,11 +4,11 @@ export const profile = {
   role: "Computer Science Student",
 
   description:
-    "Computer Science student focused on building practical AI solutions using Machine Learning, RAG, and intelligent systems.",
+    "Computer Science student passionate about AI Engineering, Machine Learning, and building intelligent data-driven solutions.",
 
   about: [
-    "I’m a Computer Science student with a strong interest in Artificial Intelligence and Machine Learning. I enjoy turning ideas into practical solutions, from developing machine learning models to building AI-powered applications.",
-    "I’m particularly interested in Machine Learning, AI Agents, and Retrieval-Augmented Generation (RAG). Through academic and personal projects, I’m continuously developing my skills in data processing, model development, and AI system implementation while improving my ability to solve problems effectively and work collaboratively.",
+    "I’m a Computer Science student with an academic focus on Intelligent Systems and a strong interest in AI Engineering and Data Engineering. I enjoy building practical technology solutions, from developing data pipelines and managing databases to creating machine learning models and AI-powered applications.",
+    "Through academic and personal projects, I’ve gained hands-on experience in data processing, ETL pipelines, database management, SQL, machine learning, and AI application development. I’m particularly interested in Machine Learning, Deep Learning, Generative AI, AI Agents, and Retrieval-Augmented Generation (RAG), while continuously expanding my technical skills and problem-solving abilities.",
   ],
 
   linkedin: "https://www.linkedin.com/",
