@@ -14,7 +14,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/",
   github: "https://github.com/Vann0505",
 
-  contact: "#",
+  contact: "wa.me/081213561265",
 
-  cvUrl: "/CV_EvanVarianJonandha.pdf",
+  cvUrl: "/CV_Evan_Varian_Jonandha_.pdf",
 };
